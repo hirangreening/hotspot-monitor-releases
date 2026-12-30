@@ -53,7 +53,7 @@ newer, do not uninstall — just refresh in Obtainium.
 **[Hotspot Monitor 1.2.0](https://github.com/hirangreening/hotspot-monitor-releases/releases/tag/v1.2.0)**
 
 - APK: `hotspot-monitor-1.2.0-release.apk`
-- SHA-256: `b6a474345aae359a22b2a119eac4f6d43322f6271f79ec9088f136eda1ef4454`
+- SHA-256: `85a18ed2efccd3643caf72c49f699f896b31521bf1cace17302226392f23fd0a`
 - Release signer SHA-256: `5DA59B05D4A59E836930971DCE890F82B15F377A9F1E1AFE3C652419C7BAAD4B`
 - Persistence (Room/WorkManager history) is **OFF** by default.
 
